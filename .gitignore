@@ -5,3 +5,5 @@
 /.vs
 /MyBlog/.vs
 /MyBlog/obj
+config.bat
+node_modules
